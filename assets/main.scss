@@ -9,3 +9,9 @@
 .post-link:hover {
   color: #111;
 }
+
+// Footer links back to the home page, styled like the surrounding text
+.footer-home,
+.footer-home:visited {
+  color: inherit;
+}
