@@ -1,0 +1,19 @@
+title: DevOps and Bots
+description: >-
+  Night Shift Engineering. A platform engineer on maternity leave,
+  sharpening her AI skills one 3am at a time.
+url: "https://nehrini.github.io"
+baseurl: "/devops-and-bots"
+
+theme: minima
+show_excerpts: true
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
