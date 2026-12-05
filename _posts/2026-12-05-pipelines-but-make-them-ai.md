@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Pipelines, But Make Them AI"
+redirect_from: /2026/12/05/pipelines-but-make-them-ai.html
 date: 2026-12-05 07:00:00 +0000
 description: "Part 7 of Night Shift Engineering: where AI genuinely earns its place in the build-test-deploy pipeline, and why it should never have the final say on what goes live."
 ---

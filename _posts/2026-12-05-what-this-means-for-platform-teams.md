@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "What This Means for Platform Teams"
+redirect_from: /2026/12/05/what-this-means-for-platform-teams.html
 date: 2026-12-05 07:06:00 +0000
 description: "Part 8 of Night Shift Engineering: AI agents are a new kind of engineer on the road, and platform teams are the ones who build the road. Here's what changes, and what doesn't."
 ---

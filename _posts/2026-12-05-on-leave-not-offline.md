@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "On Leave, Not Offline"
+redirect_from: /2026/12/05/on-leave-not-offline.html
 description: "Part 1 of Night Shift Engineering: being called obsolete, why the SRE in me isn't panicking, and my first 3am incident."
 ---
 

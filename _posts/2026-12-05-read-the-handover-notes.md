@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Read the Handover Notes"
+redirect_from: /2026/12/05/read-the-handover-notes.html
 date: 2026-12-05 06:30:00 +0000
 description: "Part 3 of Night Shift Engineering: handing a design over to an AI agent to build, and why a good handover matters as much for agents as it does for people."
 ---

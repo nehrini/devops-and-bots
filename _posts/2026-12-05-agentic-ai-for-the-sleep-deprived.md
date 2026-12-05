@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Agentic AI for the Sleep-Deprived"
+redirect_from: /2026/12/05/agentic-ai-for-the-sleep-deprived.html
 date: 2026-12-05 06:47:00 +0000
 description: "Part 5 of Night Shift Engineering: a no-jargon guide to what agentic AI actually is, and why the person using the biggest words isn't always the expert in the room."
 ---

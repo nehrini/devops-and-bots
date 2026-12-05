@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "My New Junior Engineer Never Sleeps (Unlike Me)"
+redirect_from: /2026/12/05/my-new-junior-engineer-never-sleeps.html
 date: 2026-12-05 06:37:00 +0000
 description: "Part 4 of Night Shift Engineering: working with an AI agent day to day, why \"no, simpler\" is my most-used prompt, and how to decide when to trust it."
 ---

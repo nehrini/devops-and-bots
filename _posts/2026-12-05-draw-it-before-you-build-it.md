@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Draw It Before You Build It"
+redirect_from: /2026/12/05/draw-it-before-you-build-it.html
 date: 2026-12-05 06:00:00 +0000
 description: "Part 2 of Night Shift Engineering: when AI can build almost anything in seconds, good design decisions matter more than ever. Plus a 3am lesson in what happens when they are missed."
 ---

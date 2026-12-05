@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Guardrails, Not Gatekeepers"
+redirect_from: /2026/12/05/guardrails-not-gatekeepers.html
 date: 2026-12-05 06:53:00 +0000
 description: "Part 6 of Night Shift Engineering: what an AI agent should be allowed to do on its own, why that matters more than how clever it is, and what healthcare has taught me about getting the balance right."
 ---
