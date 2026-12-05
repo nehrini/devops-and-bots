@@ -1,0 +1,11 @@
+---
+---
+
+@import "minima";
+
+// Post titles in black rather than the theme's link blue
+.post-link,
+.post-link:visited,
+.post-link:hover {
+  color: #111;
+}
